@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SP Coffee Bar - Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>SP Coffee Bar</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#varieties" class="nav-link">Varieties</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-image"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to SP Coffee Bar</h1>
+            <p class="hero-subtitle">Experience the finest tea, coffee, and snacks in Salem town</p>
+            <a href="#menu" class="cta-button">Explore Our Menu</a>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About SP Coffee Bar</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <!-- Side Scrolling Image Gallery -->
+                <div class="about-gallery-wrapper">
+                    <div class="gallery-scroll">
+                        <div class="gallery-item">
+                            <img src="https://www.honeywhatscooking.com/wp-content/uploads/2019/04/Kadak-Masala-Chai-1-780x518.jpg" alt="plain tea">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://ministryofcurry.com/wp-content/uploads/2025/08/samosa-6.jpg" alt="Samosa">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://media.istockphoto.com/id/1426308134/photo/south-indian-filter-coffee-served-in-a-traditional-tumbler-or-cup-over-roasted-raw-beans.jpg?s=612x612&w=0&k=20&c=0_pG57x7SK2y8hEBpcMvUrmBLtkwwWfdKDD4p4BZqhk=" alt="Coffee">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://www.awesomecuisine.com/wp-content/uploads/2011/04/Soya-Onion-Pakoda.jpg" alt="Pakoda">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://i.pinimg.com/736x/c2/38/83/c238838927d71eb051ec72bd7f2635e5.jpg" alt="Tomato rice">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://www.secondrecipe.com/wp-content/uploads/2019/12/medu-wada.jpg" alt="Medhu vadai">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="about-description">
+                        Welcome to SP Coffee Bar, your neighborhood destination for authentic Tamil Nadu style tea, coffee, and traditional snacks. 
+                        We take pride in serving the finest beverages and delicious snacks that bring comfort and joy to your day.
+                    </p>
+                    <p class="about-description">
+                        Our passion for quality ingredients and traditional Tamil recipes ensures that every cup of tea, every brew of filter coffee, 
+                        and every snack we serve is crafted with care and attention to detail. Whether you're starting your morning 
+                        with a hot cup of masala chai or enjoying an evening snack with friends, SP Coffee Bar is here to make your 
+                        moments special.
+                    </p>
+                    <p class="about-description">
+                        Step into our cozy space and discover a world of flavors that will warm your heart and delight your taste buds.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Varieties Counter Section -->
+    <section class="varieties-section" id="varieties">
+        <div class="container">
+            <div class="varieties-content">
+                <h2 class="varieties-title">We Offer</h2>
+                <div class="counter-wrapper">
+                    <div class="counter-number" id="counter">0</div>
+                    <span class="counter-plus">+</span>
+                </div>
+                <p class="varieties-text">Delicious Varieties</p>
+                <p class="varieties-subtext">From traditional teas to modern flavors, explore our extensive collection</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Discover our wide selection of beverages and snacks</p>
+            </div>
+
+            <!-- Menu Filter Buttons -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="tea">Tea</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="herbal-tea">Herbal Tea</button>
+                <button class="filter-btn" data-filter="rice">Variety Rice</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+            </div>
+
+            <!-- Tea Category -->
+            <div class="menu-category" data-category="tea">
+                <h3 class="category-title">Tea</h3>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="tea">
+                        <div class="menu-item-image">
+                            <img src="https://www.honeywhatscooking.com/wp-content/uploads/2019/04/Kadak-Masala-Chai-1-780x518.jpg" alt="Plain Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Plain Tea</h4>
+                            <p class="menu-item-description">Classic plain tea, perfectly brewed in traditional Tamil style</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="tea">
+                        <div class="menu-item-image">
+                            <img src="https://shivanilovesfood.com/wp-content/uploads/2022/08/Chai-6.jpg" alt="Masala Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Masala Tea</h4>
+                            <p class="menu-item-description">Traditional Tamil Nadu masala chai with aromatic spices</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="tea">
+                        <div class="menu-item-image">
+                            <img src="https://cdn.shopify.com/s/files/1/0687/6050/2545/files/Ginger_Premix_Tea.png?v=1673889776" alt="Ginger Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Ginger Tea</h4>
+                            <p class="menu-item-description">Warming ginger tea for wellness</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="tea">
+                        <div class="menu-item-image">
+                            <img src="https://us.123rf.com/450wm/margo7999/margo79991912/margo7999191200129/135302873-glass-cup-of-fruit-tea-with-black-currant-berries-on-a-wooden-table-in-the-open-air-close-up.jpg?ver=6" alt="Blackcurrant Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Blackcurrant Tea</h4>
+                            <p class="menu-item-description">Fruity and refreshing blackcurrant tea</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="tea">
+                        <div class="menu-item-image">
+                            <img src="https://images.ctfassets.net/jbquigiuzvay/bPC877K5XTBRxlfaJFkCw/03acf2d751b14b67dd8eb004cd37cf35/What_are_the_Health_Benefits_of_Hibiscus_Tea.webp" alt="Hibiscus Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Hibiscus Tea</h4>
+                            <p class="menu-item-description">Tangy and vibrant hibiscus tea</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="tea">
+                        <div class="menu-item-image">
+                            <img src="https://budleaf.com/wp-content/uploads/2024/06/AdobeStock_63213307-scaled.jpeg" alt="Rose Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Rose Tea</h4>
+                            <p class="menu-item-description">Delicate and fragrant rose tea</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coffee Category -->
+            <div class="menu-category" data-category="coffee">
+                <h3 class="category-title">Coffee</h3>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="coffee">
+                        <div class="menu-item-image">
+                            <img src="https://media.istockphoto.com/id/1426308134/photo/south-indian-filter-coffee-served-in-a-traditional-tumbler-or-cup-over-roasted-raw-beans.jpg?s=612x612&w=0&k=20&c=0_pG57x7SK2y8hEBpcMvUrmBLtkwwWfdKDD4p4BZqhk=" alt="Filter Coffee">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Coffee</h4>
+                            <p class="menu-item-description">Rich and aromatic South Indian filter coffee</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="coffee">
+                        <div class="menu-item-image">
+                            <img src="https://dropinblog.net/34246085/files/featured/all_about_black_coffee.png" alt="Black Coffee">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Black Coffee</h4>
+                            <p class="menu-item-description">Strong and bold black coffee, pure and energizing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Herbal Tea Category -->
+            <div class="menu-category" data-category="herbal-tea">
+                <h3 class="category-title">Herbal Tea</h3>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="herbal-tea">
+                        <div class="menu-item-image">
+                            <img src="https://cdn.shopify.com/s/files/1/0624/5495/6194/files/green_tea_benefits_480x480.jpg?v=1707979420" alt="Green Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Green Tea</h4>
+                            <p class="menu-item-description">Refreshing and healthy green tea</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="herbal-tea">
+                        <div class="menu-item-image">
+                            <img src="https://connect.healthkart.com/wp-content/uploads/2023/06/lemon-tea-recipe_900.jpg" alt="Lemon Tea">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Lemon Tea</h4>
+                            <p class="menu-item-description">Zesty lemon tea with a tangy twist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Variety Rice Category -->
+            <div class="menu-category" data-category="rice">
+                <h3 class="category-title">Variety Rice</h3>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="rice">
+                        <div class="menu-item-image">
+                            <img src="https://i.pinimg.com/736x/c2/38/83/c238838927d71eb051ec72bd7f2635e5.jpg" alt="Tomato Rice">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Tomato Rice</h4>
+                            <p class="menu-item-description">Tangy and flavorful tomato rice with aromatic spices</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="rice">
+                        <div class="menu-item-image">
+                            <img src="https://i0.wp.com/www.chitrasfoodbook.com/wp-content/uploads/2013/12/curd-rice-plate.jpg?w=1200&ssl=1" alt="Curd Rice">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Curd Rice</h4>
+                            <p class="menu-item-description">Cool and refreshing curd rice, perfect comfort food</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="rice">
+                        <div class="menu-item-image">
+                            <img src="https://priyakitchenette.com/wp-content/uploads/2013/10/lemon-rice.jpg" alt="Lemon Rice">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Lemon Rice</h4>
+                            <p class="menu-item-description">Zesty lemon rice with South Indian spices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Snacks Category -->
+            <div class="menu-category" data-category="snacks">
+                <h3 class="category-title">Snacks</h3>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="snacks">
+                        <div class="menu-item-image">
+                            <img src="https://www.secondrecipe.com/wp-content/uploads/2019/12/medu-wada.jpg"  alt="Medhu Vadai">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Medhu Vadai</h4>
+                            <p class="menu-item-description">Crispy and fluffy Tamil Nadu style lentil fritters</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="snacks">
+                        <div class="menu-item-image">
+                            <img src="https://www.spiceindiaonline.com/wp-content/uploads/2017/11/Vazhakkai-Bajji-1.jpg" height="0px" width="0px" alt="Bajji">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Bajji</h4>
+                            <p class="menu-item-description">Spicy South Indian vegetable fritters</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="snacks">
+                        <div class="menu-item-image">
+                            <img src="https://ministryofcurry.com/wp-content/uploads/2025/08/samosa-6.jpg" alt="Samosa">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Samosa</h4>
+                            <p class="menu-item-description">Crispy pastry filled with spiced potatoes</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="snacks">
+                        <div class="menu-item-image">
+                            <img src="https://www.awesomecuisine.com/wp-content/uploads/2011/04/Soya-Onion-Pakoda.jpg" alt="Pakoda">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Pakoda</h4>
+                            <p class="menu-item-description">Deep-fried vegetable fritters, Tamil style</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="snacks">
+                        <div class="menu-item-image">
+                            <img src="https://vaya.in/recipes/wp-content/uploads/2018/03/Masala-Vada.jpg" alt="Masal Vada">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Masal Vada</h4>
+                            <p class="menu-item-description">Spiced lentil vada with traditional herbs</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="snacks">
+                        <div class="menu-item-image">
+                            <img src="https://i.ytimg.com/vi/Xb2dLKNRCA8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDzo0YYbrD-JO5hpgNNN2ul6e4mOQ" alt="Boonda">
+                        </div>
+                        <div class="menu-item-content">
+                            <h4 class="menu-item-name">Keerai Boonda</h4>
+                            <p class="menu-item-description">Crispy round fritters, perfect Tamil snack</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3 class="footer-logo">
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    SP Coffee Bar</h3>
+                <p class="footer-text">Serving quality tea, coffee, and snacks with love</p>
+                <p>SAP Complex, Pillukadai Bus stop, Trichy main road, Dadagapatty, Salem - 636006</p>
+                <p class="footer-copyright">&copy; 2025 SP Coffee Bar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
